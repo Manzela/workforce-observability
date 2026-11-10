@@ -5,6 +5,42 @@
       {
         "command": ".cursor/hooks/session-start.sh"
       }
+    ],
+    "beforeSubmitPrompt": [
+      {
+        "type": "command",
+        "command": ".cursor/hooks/capture.sh user-prompt-submit"
+      }
+    ],
+    "preToolUse": [
+      {
+        "type": "command",
+        "command": ".cursor/hooks/capture.sh pre-tool-use"
+      }
+    ],
+    "postToolUse": [
+      {
+        "type": "command",
+        "command": ".cursor/hooks/capture.sh post-tool-use"
+      }
+    ],
+    "postToolUseFailure": [
+      {
+        "type": "command",
+        "command": ".cursor/hooks/capture.sh post-tool-use"
+      }
+    ],
+    "preCompact": [
+      {
+        "type": "command",
+        "command": ".cursor/hooks/capture.sh pre-compact"
+      }
+    ],
+    "stop": [
+      {
+        "type": "command",
+        "command": ".cursor/hooks/capture.sh stop"
+      }
     ]
   }
 }
